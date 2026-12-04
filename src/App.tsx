@@ -145,8 +145,10 @@ export default function App() {
     setSearchedFor(query);
 
     try {
+      const API_BASE_URL = import.meta.env.VITE_API_BASE_URL || "";
+
       const response = await fetch(
-        `/api/search?q=${encodeURIComponent(query)}`
+        `${API_BASE_URL}/api/search?q=${encodeURIComponent(query)}`
       );
 
       const data = await response.json();

@@ -1,3 +1,4 @@
+
 {
   "name": "youtube-video-finder",
   "private": true,
@@ -5,6 +6,7 @@
     "dev": "concurrently \"npm run server\" \"npm run client\"",
     "server": "node --watch server/index.js",
     "client": "vite --host 0.0.0.0",
+    "start": "node server/index.js",
     "build": "vite build",
     "preview": "vite preview"
   },
